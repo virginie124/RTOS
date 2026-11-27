@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ESP-IDF: Debug project",
+            "type": "espressif",
+            "request": "launch",
+            "tlogWrite": true,
+            "logLevel": 2
+        }
+    ]
+}
